@@ -1,0 +1,38 @@
+# dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# production
+build/
+
+# TypeScript
+*.tsbuildinfo
+
+# testing / e2e
+test-results/
+playwright-report/
+blob-report/
+coverage/
+
+# environment
+.env
+.env*.local
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Vercel
+.vercel
+
+# OS
+.DS_Store
+Thumbs.db
+
+# local tooling (may contain machine-specific paths)
+.claude/settings.local.json
